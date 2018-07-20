@@ -9,7 +9,8 @@ Welcome to the harvey_data_process wiki!
 
 
 ## 1. Manual inspect and remove bad bounding boxes
-- Plot bounding boxes over big tiffs with bbox uids. Manual record the uids of bad labels
+- Plot bounding boxes over big tiffs with bbox uids. Manual record the uids of bad labels 
+  see: https://docs.google.com/spreadsheets/d/1cM3rtlTsm7c_epMxBTthn8443_JLlq0T1ZI9OH97jps/edit?usp=sharing 
 - Delete uids of bad labels from geojson, form a new geojson label file
 
 
