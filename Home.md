@@ -18,12 +18,12 @@ Welcome to the harvey_data_process wiki!
 - Split geojson file to form training label geojson file and test label geojson file
 
 ## 3. Get statistics of training and testing data
-- # of training big chips:
-- # of test big chips:
-- # of training bboxes for class 1:
-- # of training bboxes for class 2:
-- # of test bboxes for class 1:
-- # of test bboxes for class 2: 
+- number of training big chips:
+- number of test big chips:
+- number of training bboxes for class 1:
+- number of training bboxes for class 2:
+- number of test bboxes for class 1:
+- number of test bboxes for class 2: 
 
 
 
