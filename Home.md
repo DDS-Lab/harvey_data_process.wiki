@@ -41,3 +41,9 @@ Welcome to the harvey_data_process wiki!
 ## 6. convert into TF-record
 - convert training and validation images and bboxes to TF-record formats. 
 - create .pbtxt file as label map (1: damaged buildings, 2: non-damaged buildings)
+
+
+
+# Inference
+
+TODO
