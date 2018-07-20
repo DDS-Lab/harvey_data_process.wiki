@@ -26,5 +26,18 @@ Welcome to the harvey_data_process wiki!
 - number of test bboxes for class 2: 
 
 
+## 4. Chip big tifs into smaller tifs (512 x 512)
+- Chip 2048 tif into 512 tifs
+- further split training data into train and validation, 7: 3
+- discard black small tifs and their bboxes on the fly for train and val
+- automatically removing cloud-covered bboxes on the fly for train and val
+- remove small chips that do not contain any bboxes
 
+## 5. augmentation 
+- Augment damaged buildings by zooming in regions with damaged buildings
+- TODO: augmentation strategy for damaged buildings
+- Randomly select a portion of images to do Gaussian blur/ rotate / translate 
 
+## 6. convert into TF-record
+- convert training and validation images and bboxes to TF-record formats. 
+- create .pbtxt file as label map (1: damaged buildings, 2: non-damaged buildings)
