@@ -15,7 +15,7 @@ Welcome to the harvey_data_process wiki!
 
 
 ## 2. Train-test split
-- Split training and test data to 7 : 3
+- Split training and test data to 8:2
 - Split geojson file to form training label geojson file and test label geojson file
 
 ## 3. Get statistics of training and testing data
