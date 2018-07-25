@@ -13,3 +13,16 @@
 
 - actual chips included in train image folder: 730, test: 183
 
+
+
+INFO:root:Max chips per resolution: 2827 
+INFO:root:Tot Box: 78463
+INFO:root:Chips: 1885
+for class: 1
+augmentation applied:  15296
+num of black small chips removed:  274
+num of small chips containing clouds: 16
+INFO:root:saved: 16585 train chips
+INFO:root:saved: 596 test chips
+
+
