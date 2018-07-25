@@ -7,7 +7,9 @@
 # Second Run#
 
 - geojson file: just_buildings_w_uid_second_round.geojson
-- total # of bboxes: 10770 (all damaged buildings)
-- unique 2048 chips in geojson: 854
+- total # of bboxes: 10770 (all damaged buildings) = (8999 training + 1771 test)
+- unique 2048 chips in geojson: 854 (680 for training + 174 in test)
 
-- chips included in train image set: 730, test: 183
+
+- actual chips included in train image folder: 730, test: 183
+
