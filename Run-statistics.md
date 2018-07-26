@@ -27,5 +27,5 @@
 
 - output: harvey_test_second.record (**val**) and harvey_train_second.record (train)
 
-- note: harvey_test_second.record is actually for validation. 
+- **note: harvey_test_second.record is actually for validation. **
 
