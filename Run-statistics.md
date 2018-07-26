@@ -15,15 +15,15 @@
 
 - for training data: created val / train = 0.33
 
--- INFO:root:Max chips per resolution: 2827 
--- INFO:root:Tot Box: 78463
--- INFO:root:Chips: 1885
--- for class: 1
--- augmentation applied:  15296
--- num of black small chips removed:  274
--- num of small chips containing clouds: 16
--- INFO:root:saved: 16585 train chips
--- INFO:root:saved: 596 test chips
+- INFO:root:Max chips per resolution: 2827 
+- INFO:root:Tot Box: 78463
+- INFO:root:Chips: 1885
+- for class: 1
+- augmentation applied:  15296
+- num of black small chips removed:  274
+- num of small chips containing clouds: 16
+- INFO:root:saved: 16585 train chips
+- INFO:root:saved: 596 test chips
 
 - output: harvey_test_second.record (val) and harvey_train_second.record (train)
 
