@@ -25,6 +25,7 @@
   - INFO:root:saved: 16585 train chips
   - INFO:root:saved: 596 test chips
 
-- output: harvey_test_second.record (val) and harvey_train_second.record (train)
+- output: harvey_test_second.record (**val**) and harvey_train_second.record (train)
 
+- note: harvey_test_second.record is actually for validation. 
 
