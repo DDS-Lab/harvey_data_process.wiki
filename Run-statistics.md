@@ -30,3 +30,9 @@
 - **note: harvey_test_second.record is actually for validation. **
 - Create a toy image set for visualizing model inferences: 146 chips from training data. This toy set contains randomly training and validation images
 
+- augmentation applied: one training image was augmented into 15 images. 
+
+# Third Run
+
+- Same big tifs and geojson files as the second run, no manual inspection applied
+- chipped into 256 * 256 small chips
