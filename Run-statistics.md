@@ -28,4 +28,5 @@
 - output: harvey_test_second.record (**val**) and harvey_train_second.record (train)
 
 - **note: harvey_test_second.record is actually for validation. **
+- Create a toy image set for visualizing model inferences: 146 chips from training data. This toy set contains randomly training and validation images
 
