@@ -17,7 +17,7 @@
 
   - INFO:root:Max chips per resolution: 2827 
   - INFO:root:Tot Box: 78463
-  - INFO:root:Chips: 1885
+  - INFO:root:Chips: 1885 (train + val 512 x 512)
   - for class: 1
   - augmentation applied:  15296
   - num of black small chips removed:  274
@@ -39,7 +39,7 @@
 
   - INFO:root:Max chips per resolution: 4782 
   - INFO:root:Tot Box: 82968
-  - INFO:root:Chips: 3188
+  - INFO:root:Chips: 3188 (train + val: 256 x 256)
   - for class: 1
   - augmentation applied:  26489
   - num of black small chips removed:  978
