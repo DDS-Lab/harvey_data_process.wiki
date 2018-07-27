@@ -49,7 +49,7 @@ With augmentation
    - INFO:root:saved: 944 test chips
 
 
-No augmentation:
+No augmentation for training and val
 
     - INFO:root:Max chips per resolution: 4288 
     - INFO:root:Tot Box: 8999
@@ -58,3 +58,14 @@ No augmentation:
     - num of small chips containing clouds: 19
     - INFO:root:saved: 1997 train chips
     - INFO:root:saved: 862 test chips
+
+
+Test data:
+
+   - INFO:root:Max chips per resolution: 931 
+   - INFO:root:Tot Box: 1723
+   - INFO:root:Chips: 621
+   - num of black small chips removed:  248
+   - num of small chips containing clouds: 5
+   - INFO:root:saved: 427 train chips
+   - INFO:root:saved: 194 test chips
