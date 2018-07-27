@@ -75,7 +75,7 @@ Test data:
    - INFO:root:saved: 194 test chips
 
 ### **note**
-Changes did to test data: remove black big tiffs and bboxes in folder (harvey_test_second), and recreate geojson (harvey_test_second.geojson)
+Changes need to do with the test data: remove black big tiffs and bboxes in folder (harvey_test_second), and recreate geojson (harvey_test_second.geojson)
 
 original: 
     - geojson file: just_buildings_w_uid_second_round.geojson
