@@ -33,7 +33,7 @@
 
 - augmentation applied: one training image was augmented into 15 images. 
 
-# Third Run (faster-rcnn-inceptionV2)
+# Third Run (faster-rcnn-inceptionV2 / SSD-inceptionV2)
 
 - Same big tifs and geojson files as the second run, no manual inspection applied
 - chipped into 256 * 256 small chips
