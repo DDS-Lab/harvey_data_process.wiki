@@ -4,7 +4,7 @@
 - total # of bboxes: 10866 (all damaged buildings)
 - unique 2048 chips in geojson: 862
 
-# Second Run
+# Second Run (ssd-inceptionV2)
 
 - geojson file: just_buildings_w_uid_second_round.geojson
 - total # of bboxes: 10770 (all damaged buildings) = (8999 training + 1771 test)
@@ -32,18 +32,18 @@
 
 - augmentation applied: one training image was augmented into 15 images. 
 
-# Third Run
+# Third Run (faster-rcnn-inceptionV2)
 
 - Same big tifs and geojson files as the second run, no manual inspection applied
 - chipped into 256 * 256 small chips
 
 
-INFO:root:Max chips per resolution: 4288 
-INFO:root:Tot Box: 62842
-INFO:root:Chips: 2859
-for class: 1
-augmentation applied:  17418
-num of black small chips removed:  978
-num of small chips containing clouds: 19
-INFO:root:saved: 19333 train chips
-INFO:root:saved: 944 test chips
+ - INFO:root:Max chips per resolution: 4288 
+ - INFO:root:Tot Box: 62842
+ - INFO:root:Chips: 2859
+ - for class: 1
+ - augmentation applied:  17418
+ - num of black small chips removed:  978
+ - num of small chips containing clouds: 19
+ - INFO:root:saved: 19333 train chips
+ - INFO:root:saved: 944 test chips
