@@ -73,3 +73,10 @@ Test data:
    - num of small chips containing clouds: 5
    - INFO:root:saved: 427 train chips
    - INFO:root:saved: 194 test chips
+
+**note**
+Changes did to test data: remove black big tiffs and bboxes in folder (harvey_test_second), and recreate geojson (harvey_test_second.geojson)
+
+original: 
+    - geojson file: just_buildings_w_uid_second_round.geojson
+    - total # of bboxes: 10770 (all damaged buildings) = (8999 training + 1771 test)
