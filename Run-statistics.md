@@ -74,7 +74,7 @@ Test data:
    - INFO:root:saved: 427 train chips
    - INFO:root:saved: 194 test chips
 
-**note**
+### **note**
 Changes did to test data: remove black big tiffs and bboxes in folder (harvey_test_second), and recreate geojson (harvey_test_second.geojson)
 
 original: 
