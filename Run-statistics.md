@@ -80,3 +80,6 @@ Changes need to do with the test data: remove black big tiffs and bboxes in fold
 original: 
     - geojson file: just_buildings_w_uid_second_round.geojson
     - total # of bboxes: 10770 (all damaged buildings) = (8999 training + 1771 test)
+    - actual chips included in train image folder: 730, test: 183
+
+Manually removed 7 big tiffs with black regions, recreated geojson
