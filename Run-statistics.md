@@ -83,3 +83,6 @@ original:
     - actual chips included in train image folder: 730, test: 183
 
 Manually removed 7 big tiffs with black regions, recreated geojson
+     - actual files in test image folder: 176
+     -  The total number of bboxes for  test:  1702
+     -  The total number of 2048 chips for test:  167
