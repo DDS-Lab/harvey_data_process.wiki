@@ -37,13 +37,24 @@
 - Same big tifs and geojson files as the second run, no manual inspection applied
 - chipped into 256 * 256 small chips
 
+With augmentation
+   - INFO:root:Max chips per resolution: 4288 
+   - INFO:root:Tot Box: 62842
+   - INFO:root:Chips: 2859
+   - for class: 1
+   - augmentation applied:  17418
+   - num of black small chips removed:  978
+   - num of small chips containing clouds: 19
+   - INFO:root:saved: 19333 train chips
+   - INFO:root:saved: 944 test chips
 
- - INFO:root:Max chips per resolution: 4288 
- - INFO:root:Tot Box: 62842
- - INFO:root:Chips: 2859
- - for class: 1
- - augmentation applied:  17418
- - num of black small chips removed:  978
- - num of small chips containing clouds: 19
- - INFO:root:saved: 19333 train chips
- - INFO:root:saved: 944 test chips
+
+No augmentation:
+
+    - INFO:root:Max chips per resolution: 4288 
+    - INFO:root:Tot Box: 8999
+    - INFO:root:Chips: 2859
+    - num of black small chips removed:  978
+    - num of small chips containing clouds: 19
+    - INFO:root:saved: 1997 train chips
+    - INFO:root:saved: 862 test chips
