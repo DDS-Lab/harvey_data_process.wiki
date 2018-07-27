@@ -38,6 +38,8 @@
 - Same big tifs and geojson files as the second run, no manual inspection applied
 - chipped into 256 * 256 small chips
 - In script, removed invalide bboxes (all zeros, out of bounds, contain NaNs)
+- faster-rcnn-inceptionV2: SSD-Xviews
+
 
 With augmentation
    - INFO:root:Max chips per resolution: 4288 
