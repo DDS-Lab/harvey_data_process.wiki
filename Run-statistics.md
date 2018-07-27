@@ -38,26 +38,12 @@
 - chipped into 256 * 256 small chips
 
 
-(deprecate)
-  - INFO:root:Max chips per resolution: 4782 
-  - INFO:root:Tot Box: 82968
-  - INFO:root:Chips: 3188 (train + val: 256 x 256)
-  - for class: 1
-  - augmentation applied:  26489
-  - num of black small chips removed:  978
-  - num of small chips containing clouds: 19
-  - INFO:root:saved: 28640 train chips
-  - INFO:root:saved: 1037 test chips
-
-
-
-
 INFO:root:Max chips per resolution: 4288 
-INFO:root:Tot Box: 79025
+INFO:root:Tot Box: 62842
 INFO:root:Chips: 2859
 for class: 1
-augmentation applied:  22720
+augmentation applied:  17418
 num of black small chips removed:  978
 num of small chips containing clouds: 19
-INFO:root:saved: 24640 train chips
-INFO:root:saved: 939 test chips
+INFO:root:saved: 19333 train chips
+INFO:root:saved: 944 test chips
