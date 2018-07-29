@@ -88,7 +88,7 @@ Manually removed 7 big tiffs with black regions, recreated geojson
      -  The total number of 2048 chips for test:  167
 
 
-# Tomnod + MS, 2 classes #
+# Tomnod + MS, 2 classes (SSD-inception V2)#
 
 - in initial geojson (train + test, no cleaning, no chipping):
   -  The total number of bboxes for training + test:  126937
