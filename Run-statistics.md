@@ -96,7 +96,18 @@ Manually removed 7 big tiffs with black regions, recreated geojson
   -  The total number of bboxes for non-damaged buildings  training + test:  109785
   -  The total number of 2048 chips for training + test:  1014
 
+No cleaning data:
 
-  
+
+  - INFO:root:Max chips per resolution: 5511 
+  - INFO:root:Tot Box: 95009
+  - INFO:root:Chips: 3674
+  - for class: 1
+  - augmentation applied:  22707
+  - num of black small chips removed:  1343
+  - num of small chips containing clouds: 998
+  - INFO:root:saved: 25161 train chips
+  - INFO:root:saved: 1220 test chips
+
 
 
