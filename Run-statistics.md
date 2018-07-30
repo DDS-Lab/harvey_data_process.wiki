@@ -116,5 +116,13 @@ No cleaning data:
 
 - in initial geojson (train + test, no cleaning, no chipping, **clipped by ALL buildings**):
 
-
+   - INFO:root:Max chips per resolution: 27313 
+   - INFO:root:Tot Box: 208958 
+   - INFO:root:Chips: 18209
+   - for class: 1
+   - augmentation applied:  26884
+   - num of black small chips removed:  1343
+   - num of small chips containing clouds: 998
+   - INFO:root:saved: 39097 train chips
+   - INFO:root:saved: 5996 test chips
 
