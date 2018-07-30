@@ -88,16 +88,15 @@ Manually removed 7 big tiffs with black regions, recreated geojson
      -  The total number of 2048 chips for test:  167
 
 
-# Tomnod + MS, 2 classes (SSD-inception V2)#
+# Tomnod + MS, 2 classes (SSD-inception V2 on SSDXviews)#
 
-- in initial geojson (train + test, no cleaning, no chipping):
+- in initial geojson (train + test, no cleaning, no chipping,** clipped by damaged buildings only**):
   -  The total number of bboxes for training + test:  126937
   -  The total number of bboxes for damaged buildings  training + test:  17152
   -  The total number of bboxes for non-damaged buildings  training + test:  109785
   -  The total number of 2048 chips for training + test:  1014
 
 No cleaning data:
-
 
   - INFO:root:Max chips per resolution: 5511 
   - INFO:root:Tot Box: 95009
@@ -108,6 +107,9 @@ No cleaning data:
   - num of small chips containing clouds: 998
   - INFO:root:saved: 25161 train chips
   - INFO:root:saved: 1220 test chips
+
+
+
 
 
 
