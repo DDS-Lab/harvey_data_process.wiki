@@ -92,7 +92,7 @@ Manually removed 7 big tiffs with black regions, recreated geojson
 
 1) 
 
-- in initial geojson (train + test, no cleaning, no chipping, **clipped by damaged buildings only**):
+- in initial geojson (train + test, no cleaning, no chipping, **clipped by damaged buildings only**, retain only 1 class: damaged buildings):
   -  The total number of bboxes for training + test:  126937
   -  The total number of bboxes for damaged buildings  training + test:  17152
   -  The total number of bboxes for non-damaged buildings  training + test:  109785
@@ -114,7 +114,7 @@ No cleaning data:
 
 2) 
 
-- in initial geojson (train + test, no cleaning, no chipping, **clipped by ALL buildings**):
+- in initial geojson (train + test, no cleaning, no chipping, **clipped by ALL buildings**, **__retain 2 classes__**):
 
    - INFO:root:Max chips per resolution: 27313 
    - INFO:root:Tot Box: 208958 
