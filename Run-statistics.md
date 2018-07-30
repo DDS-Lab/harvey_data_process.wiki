@@ -90,7 +90,9 @@ Manually removed 7 big tiffs with black regions, recreated geojson
 
 # Tomnod + MS, 2 classes (SSD-inception V2 on SSDXviews)#
 
-- in initial geojson (train + test, no cleaning, no chipping,** clipped by damaged buildings only**):
+1) 
+
+- in initial geojson (train + test, no cleaning, no chipping, **clipped by damaged buildings only**):
   -  The total number of bboxes for training + test:  126937
   -  The total number of bboxes for damaged buildings  training + test:  17152
   -  The total number of bboxes for non-damaged buildings  training + test:  109785
@@ -110,6 +112,9 @@ No cleaning data:
 
 
 
+2) 
+
+- in initial geojson (train + test, no cleaning, no chipping, **clipped by ALL buildings**):
 
 
 
