@@ -1,8 +1,9 @@
-# First Run #
+# First Run  (Deprecated) #
 
 - geojson file: just_buildings_w_uid_cleaned.geojson
 - total # of bboxes: 10866 (all damaged buildings)
 - unique 2048 chips in geojson: 862
+
 
 # Second Run (ssd-inceptionV2)
 
