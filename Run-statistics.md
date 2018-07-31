@@ -149,4 +149,4 @@ No cleaning data:
 
 - removed train chips / test chips that do no appear in geojson
 - resulted in 712 training chips (train + val) in harvey_train_bigtiff_v3 folder = # of chips in harvey_train_second_ms_noclean.geojson
--  174 test images in harvey_test_bigtiff_v3
+-  174 test images in harvey_test_bigtiff_v3 contain black chips. Removed 6 black chips, there are 168 test 2048 chips. 
