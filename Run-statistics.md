@@ -143,3 +143,10 @@ No cleaning data:
   - num of small chips containing clouds: 998
   - INFO:root:saved: 40037 train chips
   - INFO:root:saved: 7193 test chips
+
+
+# Tomnod + MS, 2 classes (Data cleaning)#
+
+- removed train chips / test chips that do no appear in geojson
+- resulted in 712 training chips (train + val) in harvey_train_bigtiff_v3 folder = # of chips in harvey_train_second_ms_noclean.geojson
+-  174 test images in harvey_test_bigtiff_v3
