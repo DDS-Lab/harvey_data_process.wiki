@@ -153,4 +153,5 @@ No cleaning data:
 -  174 test images in harvey_test_bigtiff_v3 contain black chips. Removed 6 black chips, there are 168 test 2048 chips. 
 - TODO: need to regenerate train/test geojson based on these two folders
 
-- Split train folder further into train + val
+- Split train folder further into train + val (created training images (harvey_train_train_bigtiff_v3):  569
+created val images (harvey_train_test_bigtiff_v3):  143)
