@@ -146,7 +146,7 @@ No cleaning data:
   - INFO:root:saved: 7193 test chips
 
 
-# Tomnod + MS, 2 classes (Data cleaning)#
+# Tomnod + MS, 2 classes (Data cleaning and run SSD-Inception V2 on SSD-Xview)#
 
 - removed train chips / test chips that do no appear in geojson
 - resulted in 712 training chips (train + val) in harvey_train_bigtiff_v3 folder = # of chips in harvey_train_second_ms_noclean.geojson
