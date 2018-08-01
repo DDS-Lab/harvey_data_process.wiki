@@ -157,6 +157,17 @@ No cleaning data:
 created val images (harvey_train_test_bigtiff_v3):  143)
 
 
+- training data
+
+   - INFO:root:Tot Box: 213386
+   - INFO:root:Chips: 14660
+   - for class: 1
+   - augmentation applied:  32123
+   - num of black small chips removed:  985
+   - num of small chips containing clouds: 800
+   - INFO:root:saved: 46783 train chips
+
+
 - validation data: 
 
    - INFO:root:Max chips per resolution: 5323 
