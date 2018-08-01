@@ -152,3 +152,5 @@ No cleaning data:
 - resulted in 712 training chips (train + val) in harvey_train_bigtiff_v3 folder = # of chips in harvey_train_second_ms_noclean.geojson
 -  174 test images in harvey_test_bigtiff_v3 contain black chips. Removed 6 black chips, there are 168 test 2048 chips. 
 - TODO: need to regenerate train/test geojson based on these two folders
+
+- Split train folder further into train + val
