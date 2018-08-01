@@ -155,3 +155,13 @@ No cleaning data:
 
 - Split train folder further into train + val (created training images (harvey_train_train_bigtiff_v3):  569
 created val images (harvey_train_test_bigtiff_v3):  143)
+
+
+- validation data: 
+
+   - INFO:root:Max chips per resolution: 5323 
+   - INFO:root:Tot Box: 17206
+   - INFO:root:Chips: 3549
+   - num of black small chips removed:  318
+   - num of small chips containing clouds: 198
+   - INFO:root:saved: 3549 test chips
