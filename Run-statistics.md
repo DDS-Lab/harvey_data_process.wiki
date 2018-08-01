@@ -130,7 +130,7 @@ No cleaning data:
 
 
 
-3. on SSD_Yan
+3. on SSD_Yan  (harvey_ssd_inceptionv2_ms_noclean_1class)
 
 
 - in initial geojson (train + test, no cleaning, no chipping, **clipped by ALL buildings**, **__retain ONE classes__**):
