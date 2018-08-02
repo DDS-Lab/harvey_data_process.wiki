@@ -27,9 +27,9 @@ Welcome to the harvey_data_process wiki!
 - number of test bboxes for class 2: 
 
 
-## 4. Chip big tifs into smaller tifs (512 x 512)
-- Chip 2048 tif into 512 tifs
-- further split training data into train and validation, 7: 3
+## 4. Chip big tifs into smaller tifs 
+- Chip 2048 tif into smaller tifs
+- further split training data into train and validation
 - discard black small tifs and their bboxes on the fly for train and val
 - automatically removing cloud-covered bboxes on the fly for train and val
 - remove small chips that do not contain any bboxes
