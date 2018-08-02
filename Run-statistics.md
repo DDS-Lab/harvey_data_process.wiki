@@ -176,3 +176,13 @@ created val images (harvey_train_test_bigtiff_v3):  143)
    - num of black small chips removed:  318
    - num of small chips containing clouds: 198
    - INFO:root:saved: 3549 test chips
+
+
+- test data
+
+   - INFO:root:Max chips per resolution: 5397 
+   - INFO:root:Tot Box: 15548
+   - INFO:root:Chips: 3598
+   - num of black small chips removed:  0
+   - num of small chips containing clouds: 265
+   - INFO:root:saved: 3598 test chips
