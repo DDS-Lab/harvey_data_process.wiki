@@ -208,3 +208,4 @@ created val images (harvey_train_test_bigtiff_v3):  143)
 
 *Caveat*
 - Two ways of creating test data: 1) crop from the center; 2) regular tiling
+- Inference can be done on these two test dataset. 
