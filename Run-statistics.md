@@ -156,7 +156,7 @@ No cleaning data:
 - Split train folder further into train + val (created training images (harvey_train_train_bigtiff_v3):  569
 created val images (harvey_train_test_bigtiff_v3):  143)
 
-- note: so far ssd on this data works best. 
+- note: so far ssd on this data works well (mAP = 0.48 on test dataset). 
    - harvey_test_ms_noclean_2class_v2.record 
    - harvey_train_ms_noclean_2class_v2.record 
    - harvey_val_ms_noclean_2class_v2.record 
