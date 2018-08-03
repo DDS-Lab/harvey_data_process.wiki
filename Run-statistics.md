@@ -193,3 +193,14 @@ created val images (harvey_train_test_bigtiff_v3):  143)
 - Create train/val/test small chips by centering each bbox at the center of the chip
 - Do aggressive augmentation (one image augmented to 15) for damaged buildings
 - Randomly do shift to chips that contain ONLY non-damaged buildings. 
+
+
+
+- Val data:
+
+  - INFO:root:Max chips per resolution: 26256 
+  - INFO:root:Tot Box: 160932
+  - INFO:root:Chips: 17504
+  - num of black small chips removed:  558
+  - num of small chips containing clouds: 827
+  - INFO:root:saved: 17504 test chips
