@@ -111,7 +111,8 @@ No cleaning data:
   - INFO:root:saved: 25161 train chips
   - INFO:root:saved: 1220 test chips
 
-
+- folder: harvey_ssd_inceptionv2_ms_noclean_2class
+- note: training/val performed the best so far. mAP = 0.6 on validation set
 
 2) on SSD_Xview
 
@@ -160,6 +161,8 @@ created val images (harvey_train_test_bigtiff_v3):  143)
    - harvey_test_ms_noclean_2class_v2.record 
    - harvey_train_ms_noclean_2class_v2.record 
    - harvey_val_ms_noclean_2class_v2.record 
+
+- name: harvey_ssd_inceptionv2_ms_noclean_2class_v2
 
 - training data
 
