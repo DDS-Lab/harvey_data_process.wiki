@@ -229,3 +229,16 @@ harvey_test_noclean_2class_cropcenter.record
 
 - test data (regular chipping)
      harvey_test_ms_noclean_2class_v2.record 
+
+
+
+- train data
+
+  - INFO:root:Max chips per resolution: 105009
+  - INFO:root:Tot Box: 2319324
+  - INFO:root:Chips: 70006
+  - for class: 1
+  - augmentation applied:  176706
+  - num of black small chips removed:  949
+  - num of small chips containing clouds: 2760
+  - INFO:root:saved: 300347 train chips
