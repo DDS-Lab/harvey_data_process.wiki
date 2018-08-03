@@ -218,6 +218,7 @@ harvey_val_noclean_2class_cropcenter.record
 - test data (crop from center)
 
 harvey_test_noclean_2class_cropcenter.record 
+
     - INFO:root:Max chips per resolution: 23521 
     - INFO:root:Tot Box: 136103
     - INFO:root:Chips: 15681
