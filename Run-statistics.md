@@ -198,6 +198,8 @@ created val images (harvey_train_test_bigtiff_v3):  143)
 
 - Val data:
 
+harvey_val_noclean_2class_cropcenter.record
+
   - INFO:root:Max chips per resolution: 26256 
   - INFO:root:Tot Box: 160932
   - INFO:root:Chips: 17504
@@ -209,3 +211,17 @@ created val images (harvey_train_test_bigtiff_v3):  143)
 *Caveat*
 - Two ways of creating test data: 1) crop from the center; 2) regular tiling
 - Inference can be done on these two test dataset. 
+
+- test data (crop from center)
+
+harvey_test_noclean_2class_cropcenter.record 
+  - INFO:root:Max chips per resolution: 23521 
+  - INFO:root:Tot Box: 136103
+  - INFO:root:Chips: 15681
+  - num of black small chips removed:  0
+  - num of small chips containing clouds: 922
+  - INFO:root:saved: 15681 test chips
+
+
+- test data (regular chipping)
+  harvey_test_ms_noclean_2class_v2.record 
