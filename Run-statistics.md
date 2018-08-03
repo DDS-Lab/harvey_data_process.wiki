@@ -146,7 +146,7 @@ No cleaning data:
   - INFO:root:saved: 7193 test chips
 
 
-# Tomnod + MS, 2 classes (Data cleaning and run SSD-Inception V2 on SSD-Xview)#
+# Tomnod + MS, 2 classes (Data cleaning and run SSD-Inception V2 / Faster-rcnn on SSD-Xview)#
 
 - removed train chips / test chips that do no appear in geojson
 - resulted in 712 training chips (train + val) in harvey_train_bigtiff_v3 folder = # of chips in harvey_train_second_ms_noclean.geojson
@@ -186,3 +186,10 @@ created val images (harvey_train_test_bigtiff_v3):  143)
    - num of black small chips removed:  0
    - num of small chips containing clouds: 265
    - INFO:root:saved: 3598 test chips
+
+
+
+# Tomnod + MS, 2 classes (Chip data from bbox center and run SSD-Inception V2 on SSD-Xview)#
+- Create train/val/test small chips by centering each bbox at the center of the chip
+- Do aggressive augmentation (one image augmented to 15) for damaged buildings
+- Randomly do shift to chips that contain ONLY non-damaged buildings. 
