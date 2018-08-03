@@ -43,8 +43,16 @@ Welcome to the harvey_data_process wiki!
 - convert training and validation images and bboxes to TF-record formats. 
 - create .pbtxt file as label map (1: damaged buildings, 2: non-damaged buildings)
 
-
+# Training
+https://github.com/tensorflow/models/blob/1f562faacb0f0a083be9bcd7f9e72d94bb23e310/research/object_detection/g3doc/running_locally.md 
 
 # Inference
 
-TODO
+- Create TF record for test data
+- Generate detection results using tensorflow inference code. The results are written in a TF record file
+- Compute metrics using TF record file with tensorflow code, see here: https://github.com/tensorflow/models/blob/1f562faacb0f0a083be9bcd7f9e72d94bb23e310/research/object_detection/g3doc/oid_inference_and_evaluation.md 
+
+# Visualization
+
+- Piece together detections on small tiffs to make 2048 x 2048 tiff files. 
+
