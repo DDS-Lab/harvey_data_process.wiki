@@ -204,3 +204,7 @@ created val images (harvey_train_test_bigtiff_v3):  143)
   - num of black small chips removed:  558
   - num of small chips containing clouds: 827
   - INFO:root:saved: 17504 test chips
+
+
+*Caveat*
+- Two ways of creating test data: 1) crop from the center; 2) regular tiling
