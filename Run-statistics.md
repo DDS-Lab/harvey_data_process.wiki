@@ -253,7 +253,7 @@ harvey_test_noclean_2class_cropcenter.record
 
 
 - training data
-
+ (changed augmentation strategy: only augment chips that have class 1 > class 2)
 
    - INFO:root:Max chips per resolution: 104811 
    - INFO:root:Tot Box: 1786213
