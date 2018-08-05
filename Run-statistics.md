@@ -239,7 +239,7 @@ harvey_test_noclean_2class_cropcenter.record
 
 
 
-- train data
+- train data  (deprecated due to bad training performance)
 
   - INFO:root:Max chips per resolution: 105009
   - INFO:root:Tot Box: 2319324
@@ -249,3 +249,23 @@ harvey_test_noclean_2class_cropcenter.record
   - num of black small chips removed:  949
   - num of small chips containing clouds: 2760
   - INFO:root:saved: 300347 train chips
+
+
+
+- training data
+
+
+   - INFO:root:Max chips per resolution: 104811 
+   - INFO:root:Tot Box: 1786213
+   - INFO:root:Chips: 69874
+   - for class: 1
+   - augmentation applied:  113308
+   - num of black small chips removed:  949 
+   - num of small chips containing clouds: 2897
+   - num of original class 1 bboxes:  93190
+   - num of original class 2 bboxes:  515873
+   - num of class 1 augmented:  717058
+   - num of class 2 augmented:  460092
+   - num of class 1 in total:  810248
+   - num of class 2 in total:  975965
+   - INFO:root:saved: 242258 train chips
