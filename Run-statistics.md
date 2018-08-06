@@ -252,8 +252,8 @@ harvey_test_noclean_2class_cropcenter.record
 
 
 
-- training data
- (changed augmentation strategy: only augment chips that have class 1 > class 2)
+- training data (deprecated due to bad training performance )
+ (changed augmentation strategy: only augment chips that have class 1 > class 2, add random shift to some images that have class 1 < class 2)
 
    - INFO:root:Max chips per resolution: 104811 
    - INFO:root:Tot Box: 1786213
@@ -269,3 +269,8 @@ harvey_test_noclean_2class_cropcenter.record
    - num of class 1 in total:  810248
    - num of class 2 in total:  975965
    - INFO:root:saved: 242258 train chips
+
+
+
+- training data (deprecated due to bad training performance )
+  (Cropped from center but added random shift in x and y)
