@@ -271,6 +271,24 @@ harvey_test_noclean_2class_cropcenter.record
    - INFO:root:saved: 242258 train chips
 
 
+# Tomnod + MS, 2 classes (Chip data from bbox center with random SHIFT and run SSD-Inception V2 on SSD-Xview)#
+
+- Cropped from center but added random shift in x and y
+
+- val data
+
+harvey_val_ms_noclean_cropcenter_shift.record
+
+   - INFO:root:Max chips per resolution: 26176 
+   - INFO:root:Tot Box: 156268
+   - INFO:root:Chips: 17451
+   - num of black small chips removed:  562
+   - num of small chips containing clouds: 855
+   - INFO:root:saved: 17451 test chips
+
+
+
+
 
 - training data (deprecated due to bad training performance )
-  (Cropped from center but added random shift in x and y)
+  
