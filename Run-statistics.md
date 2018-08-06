@@ -274,6 +274,7 @@ harvey_test_noclean_2class_cropcenter.record
 # Tomnod + MS, 2 classes (Chip data from bbox center with random SHIFT and run SSD-Inception V2 on SSD-Xview)#
 
 - Cropped from center but added random shift in x and y
+- harvey_ssd_inceptionv2_ms_noclean_2class_cropcenter_shift
 
 - val data
 
