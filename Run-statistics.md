@@ -288,7 +288,14 @@ harvey_val_ms_noclean_cropcenter_shift.record
    - INFO:root:saved: 17451 test chips
 
 
+- test data
 
+   - INFO:root:Max chips per resolution: 23461 
+   - INFO:root:Tot Box: 133689
+   - INFO:root:Chips: 15641
+   - num of black small chips removed:  0
+   - num of small chips containing clouds: 984
+   - INFO:root:saved: 15641 test chips
 
 
 - training data (deprecated due to bad training performance )
