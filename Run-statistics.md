@@ -324,4 +324,4 @@ harvey_val_ms_noclean_cropcenter_shift.record
 -  Remove some chips that contain only class2
 -  Change shift method, remove black pixels resulted from it
 -  augment chips that contain at least one class 1 bbox
-
+-  test and val data still use: harvey_test_ms_noclean_2class_v2.record / harvey_val_ms_noclean_2class_v2.record
