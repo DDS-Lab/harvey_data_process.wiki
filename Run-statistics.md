@@ -149,6 +149,7 @@ No cleaning data:
 
 # Tomnod + MS, 2 classes (Data cleaning and run SSD-Inception V2 / Faster-rcnn on SSD-Xview)#
 
+- use bboxes_tomnod_2class_noclean.geojson (did not change or clean this file)
 - removed train chips / test chips that do no appear in geojson
 - resulted in 712 training chips (train + val) in harvey_train_bigtiff_v3 folder = # of chips in harvey_train_second_ms_noclean.geojson
 -  174 test images in harvey_test_bigtiff_v3 contain black chips. Removed 6 black chips, there are 168 test 2048 chips. 
