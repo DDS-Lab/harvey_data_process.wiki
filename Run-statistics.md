@@ -322,7 +322,31 @@ harvey_val_ms_noclean_cropcenter_shift.record
 # Tomnod + MS, 2 classes, Subsample non-damaged buildings, modified shifting (SSD-Inception V2)#
 -  Chip sequentially like before
 -  Get stat about # chips containing class 1 and 2, respectively
--  Remove some chips that contain only class2
--  Change shift method, remove black pixels resulted from it
+-  Remove some chips (10%) that contain only class2
+-  Change shift method, remove black pixels resulted from it, add 10 ~ 20% chips contain class1
 -  augment chips that contain at least one class 1 bbox
 -  test and val data still use: harvey_test_ms_noclean_2class_v2.record / harvey_val_ms_noclean_2class_v2.record
+
+
+Train data:
+
+* INFO:root:Max chips per resolution: 27411 
+* INFO:root:Tot Box: 603360
+* INFO:root:Chips: 18274
+* for class: 1
+* augmentation applied:  80515
+* num of black small chips removed:  1000
+* num of small chips containing clouds: 822
+* num of original class 1 bboxes:  42547
+* num of original class 2 bboxes:  65005
+* num of class 1 bbox augmented:  401311
+* num of class 2 bbox augmented:  94497
+* num of class 1 bbox in total:  443858
+* num of class 2 bbox in total:  159502
+* num of original chips that contain class 1:  7885
+* num of original chips that cntain class 2 bboxes:  13877
+* num of class 1 chips augmented:  79511
+* num of class 2 chips augmented:  34025
+* num of chips that contain class 1 bbox in total:  87396
+* num of chips that contain class 2 bbox in total:  47902
+* INFO:root:saved: 98789 train chips
