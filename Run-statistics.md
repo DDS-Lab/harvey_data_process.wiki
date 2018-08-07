@@ -315,3 +315,13 @@ harvey_val_ms_noclean_cropcenter_shift.record
   - num of class 1 in total:  783709
   - num of class 2 in total:  581138
   - INFO:root:saved: 182887 train chips
+
+
+
+# Tomnod + MS, 2 classes, Subsample non-damaged buildings, modified shifting (SSD-Inception V2)#
+-  Chip sequentially like before
+-  Get stat about # chips containing class 1 and 2, respectively
+-  Remove some chips that contain only class2
+-  Change shift method, remove black pixels resulted from it
+-  augment chips that contain at least one class 1 bbox
+
