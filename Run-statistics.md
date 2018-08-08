@@ -329,6 +329,12 @@ harvey_val_ms_noclean_cropcenter_shift.record
 
 - fixed bbox script:  harvey_ms_2class_fixedprecision.geojson 
 
+   - The total number of bboxes for training + test:  126937
+   - The total number of bboxes for damaged buildings  training + test:  12407
+   - The total number of bboxes for non-damaged buildings  training + test:  114530
+   - The total number of 2048 chips for training + test:  1014
+
+
 
 Train data:
 
