@@ -363,26 +363,26 @@ Train data(DEPRECATED)
 
 - training data
 
-  - INFO:root:Max chips per resolution: 25236
-  - INFO:root:Tot Box: 466289
-  - INFO:root:Chips: 16824
-  - for class: 1
-  - augmentation applied:  62158
-num of black small chips removed:  997
-num of small chips containing clouds: 817
-num of original class 1 bboxes:  27082
-num of original class 2 bboxes:  69387
-num of class 1 bbox augmented:  254260
-num of class 2 bbox augmented:  115560
-num of class 1 bbox in total:  281342
-num of class 2 bbox in total:  184947
-num of original chips that contain class 1:  6116
-num of original chips that cntain class 2 bboxes:  14606
-num of class 1 chips augmented:  61055
-num of class 2 chips augmented:  38932
-num of chips that contain class 1 bbox in total:  67171
-num of chips that contain class 2 bbox in total:  53538
-INFO:root:saved: 78982 train chips
+ INFO:root:Max chips per resolution: 25515 
+INFO:root:Tot Box: 491050
+INFO:root:Chips: 17010
+for class: 1
+augmentation applied:  63432
+num of black small chips removed:  1001
+num of small chips containing clouds: 815
+num of original class 1 bboxes:  29344
+num of original class 2 bboxes:  69439
+num of class 1 bbox augmented:  275847
+num of class 2 bbox augmented:  116420
+num of class 1 bbox in total:  305191
+num of class 2 bbox in total:  185859
+num of original chips that contain class 1:  6237
+num of original chips that cntain class 2 bboxes:  14767
+num of class 1 chips augmented:  62342
+num of class 2 chips augmented:  39757
+num of chips that contain class 1 bbox in total:  68579
+num of chips that contain class 2 bbox in total:  54524
+INFO:root:saved: 80442 train chips
 
 
 
