@@ -327,6 +327,8 @@ harvey_val_ms_noclean_cropcenter_shift.record
 -  augment chips that contain at least one class 1 bbox
 -  test and val data still use: harvey_test_ms_noclean_2class_v2.record / harvey_val_ms_noclean_2class_v2.record
 
+- fixed bbox script:  harvey_ms_2class_fixedprecision.geojson 
+
 
 Train data:
 
