@@ -406,3 +406,10 @@ Train data(DEPRECATED)
    - num of small chips containing clouds: 265
    - INFO:root:saved: 3598 test chips
 
+
+
+# Tomnod + MS, 2 classes, Subsample non-damaged buildings, modified shifting (SSD-Inception V2)#
+
+- sequential chip
+- do not discard class2 images
+- shift methods using crop from the center, but do not augment them
