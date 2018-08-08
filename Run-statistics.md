@@ -336,7 +336,7 @@ harvey_val_ms_noclean_cropcenter_shift.record
 
 
 
-Train data:
+Train data(DEPRECATED)
 
 * INFO:root:Max chips per resolution: 27411 
 * INFO:root:Tot Box: 603360
@@ -358,6 +358,32 @@ Train data:
 * num of chips that contain class 1 bbox in total:  87396
 * num of chips that contain class 2 bbox in total:  47902
 * INFO:root:saved: 98789 train chips
+
+
+
+- training data
+
+  - INFO:root:Max chips per resolution: 25236
+  - INFO:root:Tot Box: 466289
+  - INFO:root:Chips: 16824
+  - for class: 1
+  - augmentation applied:  62158
+num of black small chips removed:  997
+num of small chips containing clouds: 817
+num of original class 1 bboxes:  27082
+num of original class 2 bboxes:  69387
+num of class 1 bbox augmented:  254260
+num of class 2 bbox augmented:  115560
+num of class 1 bbox in total:  281342
+num of class 2 bbox in total:  184947
+num of original chips that contain class 1:  6116
+num of original chips that cntain class 2 bboxes:  14606
+num of class 1 chips augmented:  61055
+num of class 2 chips augmented:  38932
+num of chips that contain class 1 bbox in total:  67171
+num of chips that contain class 2 bbox in total:  53538
+INFO:root:saved: 78982 train chips
+
 
 
 
