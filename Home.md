@@ -35,9 +35,8 @@ Welcome to the harvey_data_process wiki!
 - remove small chips that do not contain any bboxes
 
 ## 5. augmentation 
-- Augment damaged buildings by zooming in regions with damaged buildings
-- TODO: augmentation strategy for damaged buildings
-- Randomly select a portion of images to do Gaussian blur/ rotate / translate 
+- Augment damaged buildings various combinations of augmentation techiniques
+
 
 ## 6. convert into TF-record
 - convert training and validation images and bboxes to TF-record formats. 
