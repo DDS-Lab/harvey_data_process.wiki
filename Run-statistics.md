@@ -415,7 +415,9 @@ Train data(DEPRECATED)
 - shift methods using crop from the center, but do not augment them
 
 
-harvey_train_ms_noclean_2class_fixedprecision_v2.record
+- harvey_train_ms_noclean_2class_fixedprecision_v2.record
+
+- harvey_ssd_inceptionv2_ms_noclean_2class_fixedprecision_v2
 
 
 train data
