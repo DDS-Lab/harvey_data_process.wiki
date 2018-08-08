@@ -358,3 +358,15 @@ Train data:
 * num of chips that contain class 1 bbox in total:  87396
 * num of chips that contain class 2 bbox in total:  47902
 * INFO:root:saved: 98789 train chips
+
+
+
+- val data
+
+
+   - INFO:root:Max chips per resolution: 5323 
+   - INFO:root:Tot Box: 17206
+   - INFO:root:Chips: 3549
+   - num of black small chips removed:  318
+   - num of small chips containing clouds: 198
+   - INFO:root:saved: 3549 test chips
