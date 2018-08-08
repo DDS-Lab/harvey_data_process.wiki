@@ -413,3 +413,32 @@ Train data(DEPRECATED)
 - sequential chip
 - do not discard class2 images
 - shift methods using crop from the center, but do not augment them
+
+
+harvey_train_ms_noclean_2class_fixedprecision_v2.record
+
+
+train data
+
+
+INFO:root:Max chips per resolution: 26916 
+INFO:root:Tot Box: 218974
+INFO:root:Chips: 17944
+for class: 1
+augmentation applied:  26645
+num of black small chips removed:  1001
+num of small chips containing clouds: 817
+num of original class 1 bboxes:  26715
+num of original class 2 bboxes:  68778
+num of class 1 bbox augmented:  72266
+num of class 2 bbox augmented:  51215
+num of class 1 bbox in total:  98981
+num of class 2 bbox in total:  119993
+num of original chips that contain class 1:  6021
+num of original chips that cntain class 2 bboxes:  15719
+num of class 1 chips augmented:  25806
+num of class 2 chips augmented:  17135
+number of chips added by shift:  3336
+num of chips that contain class 1 bbox in total:  31827
+num of chips that contain class 2 bbox in total:  32854
+INFO:root:saved: 44589 train chips
