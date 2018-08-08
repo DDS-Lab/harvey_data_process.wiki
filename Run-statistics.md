@@ -328,6 +328,7 @@ harvey_val_ms_noclean_cropcenter_shift.record
 -  test and val data still use: harvey_test_ms_noclean_2class_v2.record / harvey_val_ms_noclean_2class_v2.record
 
 - fixed bbox script:  harvey_ms_noclean_2class_fixedprecision.geojson (NO CLEAN)
+- On SSDXview
 
    - The total number of bboxes for training + test:  126937
    - The total number of bboxes for damaged buildings  training + test:  12407
@@ -418,7 +419,7 @@ Train data(DEPRECATED)
 - harvey_train_ms_noclean_2class_fixedprecision_v2.record
 
 - harvey_ssd_inceptionv2_ms_noclean_2class_fixedprecision_v2
-
+- on spot instances: ssd_spot_0808
 
 train data
 
