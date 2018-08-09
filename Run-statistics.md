@@ -445,3 +445,8 @@ train data
 * num of chips that contain class 1 bbox in total:  31827
 * num of chips that contain class 2 bbox in total:  32854
 * INFO:root:saved: 44589 train chips
+
+## Annotation Cleaning ##
+
+- Automatic cloud removing using var/mean thresholding, this result in:
+- Then manual inspection removed: 
