@@ -409,7 +409,7 @@ Train data(DEPRECATED)
 
 
 
-# Tomnod + MS, 2 classes, Subsample non-damaged buildings, modified shifting (SSD-Inception V2)#
+# Tomnod + MS, 2 classes, modified shifting (SSD-Inception V2)#
 
 - sequential chip
 - do not discard class2 images
