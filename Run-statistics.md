@@ -448,5 +448,6 @@ train data
 
 ## Annotation Cleaning ##
 
-- Automatic cloud removing using var/mean thresholding, this result in:
+- Automatic cloud removing using var/mean thresholding, this result in:3163
+
 - Then manual inspection removed: 
