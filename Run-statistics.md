@@ -448,6 +448,6 @@ train data
 
 ## Annotation Cleaning ##
 
-- Automatic cloud removing using var/mean thresholding, this result in:3163
+- Automatic cloud removing using var/mean thresholding, this result in:3163 (concatenated_rm_cloud_bboxid.txt)
 
 - Then manual inspection removed: 
