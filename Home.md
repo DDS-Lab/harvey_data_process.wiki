@@ -1,5 +1,3 @@
-Welcome to the harvey_data_process wiki!
-
 ## Process Flow
 
 1. convert geotiff_to_tiff.py
