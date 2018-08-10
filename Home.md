@@ -4,19 +4,25 @@ Process Flow
 
 1. convert geotiff_to_tiff.py
 2. a. plo_bbox.py
+
 b. identify_bad_labels.py
 3. a. train_test_split.py
+
 b. split_geojson.py
 4. get_data_stat.py
 5. a. wv_util.py
+
 b. process_wv_ms_train.py - to format in a way that tensorflow requires + data augmentation
 6. aug_util.py (list the diff augs)
 7. run_train.sh
 8. a. run_eval.sh
+
 b. export_model.sh
 9. a. infer_detections.sh
+
 b. cal_measure.sh (outputs csv file)
 10. a. check_model.py - place ground truth side by side with predictions
+
 b. create_detections.py
 
 # Data preparation
