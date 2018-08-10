@@ -451,3 +451,4 @@ train data
 - Automatic cloud removing using var/mean thresholding, this result in:3163 (concatenated_rm_cloud_bboxid.txt)
 
 - Then manual inspection removed: 
+    - 2 entire chips in test dataset, resulted in 166 in test
