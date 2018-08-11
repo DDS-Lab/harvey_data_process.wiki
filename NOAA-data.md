@@ -5,6 +5,31 @@
 
 # 2class chipped data #
 
+- train data (deprec):
+
+INFO:root:Max chips per resolution: 63702 
+INFO:root:Tot Box: 991445
+INFO:root:Chips: 42468
+for class: 2
+augmentation applied:  168156
+num of black small chips removed:  34666
+num of small chips containing clouds: 9
+num of original class 1 bboxes:  168595
+num of original class 2 bboxes:  59161
+num of class 1 bbox augmented:  211155
+num of class 2 bbox augmented:  552534
+num of class 1 bbox in total:  379750
+num of class 2 bbox in total:  611695
+num of original chips that contain class 1:  31179
+num of original chips that cntain class 2 bboxes:  17072
+num of class 1 chips augmented:  57905
+num of class 2 chips augmented:  164803
+num of chips that contain class 1 bbox in total:  89084
+num of chips that contain class 2 bbox in total:  181875
+INFO:root:saved: 210624 train chips
+
+
+
 - val data
 
 
