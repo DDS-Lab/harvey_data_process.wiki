@@ -5,3 +5,13 @@
    - harvey_train_train_bigtiff_v3
    - harvey_train_val_bigtiff_v3
    - harvey_test_bigtiff_v3
+
+
+# Geojson labels
+
+- Before manual cleaning
+
+* The total number of bboxes for training + test: 126937
+* The total number of bboxes for damaged buildings training + test: 12407
+* The total number of bboxes for non-damaged buildings training + test: 114530
+* The total number of 2048 chips for training + test: 1014
