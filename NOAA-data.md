@@ -7,26 +7,26 @@
 
 - train data:
 
-INFO:root:Max chips per resolution: 63702
-INFO:root:Tot Box: 634616
-INFO:root:Chips: 42468
-for class: 2
-augmentation applied:  89851
-num of black small chips removed:  34666
-num of small chips containing clouds: 9
-num of original class 1 bboxes:  168595
-num of original class 2 bboxes:  59161
-num of class 1 bbox augmented:  112855
-num of class 2 bbox augmented:  294005
-num of class 1 bbox in total:  281450
-num of class 2 bbox in total:  353166
-num of original chips that contain class 1:  31179
-num of original chips that cntain class 2 bboxes:  17072
-num of class 1 chips augmented:  30935
-num of class 2 chips augmented:  88089
-num of chips that contain class 1 bbox in total:  62114
-num of chips that contain class 2 bbox in total:  105161
-INFO:root:saved: 132319 train chips
+* INFO:root:Max chips per resolution: 63702
+* INFO:root:Tot Box: 634616
+* INFO:root:Chips: 42468
+* for class: 2
+* augmentation applied:  89851
+* num of black small chips removed:  34666
+* num of small chips containing clouds: 9
+* num of original class 1 bboxes:  168595
+* num of original class 2 bboxes:  59161
+* num of class 1 bbox augmented:  112855
+* num of class 2 bbox augmented:  294005
+* num of class 1 bbox in total:  281450
+* num of class 2 bbox in total:  353166
+* num of original chips that contain class 1:  31179
+* num of original chips that cntain class 2 bboxes:  17072
+* num of class 1 chips augmented:  30935
+* num of class 2 chips augmented:  88089
+* num of chips that contain class 1 bbox in total:  62114
+* num of chips that contain class 2 bbox in total:  105161
+* INFO:root:saved: 132319 train chips
 
 - val data
 
