@@ -27,4 +27,4 @@
 * The total number of bboxes for training + test:  120277
 * The total number of bboxes for damaged buildings  training + test:  12255
 * The total number of bboxes for non-damaged buildings  training + test:  108022
-* The total number of 2048 chips for training + test:  985
+* The total number of 2048 chips for training + test:  985  (more than actual used chips)
