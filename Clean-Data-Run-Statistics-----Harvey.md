@@ -37,6 +37,7 @@ TODO: There are fewer chips used than in geojson. Need to clean geojson
 
 - train data (harvey_train_tomnod_2class_aug.record)
 
+deprecated
 * 1. INFO:root:Max chips per resolution: 26284 
 * 1. INFO:root:Tot Box: 215043
 * 1. INFO:root:Chips: 17523
