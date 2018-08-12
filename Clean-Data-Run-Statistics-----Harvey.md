@@ -30,3 +30,30 @@ TODO: There are fewer chips used than in geojson. Need to clean geojson
 * The total number of bboxes for damaged buildings  training + test:  12255
 * The total number of bboxes for non-damaged buildings  training + test:  108022
 * The total number of 2048 chips for training + test:  985  (more than actual used chips)
+
+
+# SSD 2class + augmentation
+
+- train data
+
+* 1. INFO:root:Max chips per resolution: 26284 
+* 1. INFO:root:Tot Box: 215043
+* 1. INFO:root:Chips: 17523
+* 1. for class: 1
+* 1. augmentation applied:  26126
+* 1. num of black small chips removed:  1002
+* 1. num of small chips containing clouds: 47
+* 1. num of original class 1 bboxes:  27875
+* 1. num of original class 2 bboxes:  66800
+* 1. num of class 1 bbox augmented:  71582
+* 1. num of class 2 bbox augmented:  48786
+* 1. num of class 1 bbox in total:  99457
+* 1. num of class 2 bbox in total:  115586
+* 1. num of original chips that contain class 1:  6138
+* 1. num of original chips that cntain class 2 bboxes:  15209
+* 1. num of class 1 chips augmented:  25323
+* 1. num of class 2 chips augmented:  16306
+* 1. number of chips added by shift:  3496
+* 1. num of chips that contain class 1 bbox in total:  31461
+* 1. num of chips that contain class 2 bbox in total:  31515
+* 1. INFO:root:saved: 43649 train chips
