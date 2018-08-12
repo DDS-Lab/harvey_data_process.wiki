@@ -37,28 +37,27 @@ TODO: There are fewer chips used than in geojson. Need to clean geojson
 
 - train data (harvey_train_tomnod_2class_aug.record)
 
-deprecated
-* 1. INFO:root:Max chips per resolution: 26284 
-* 1. INFO:root:Tot Box: 215043
-* 1. INFO:root:Chips: 17523
-* 1. for class: 1
-* 1. augmentation applied:  26126
-* 1. num of black small chips removed:  1002
-* 1. num of small chips containing clouds: 47
-* 1. num of original class 1 bboxes:  27875
-* 1. num of original class 2 bboxes:  66800
-* 1. num of class 1 bbox augmented:  71582
-* 1. num of class 2 bbox augmented:  48786
-* 1. num of class 1 bbox in total:  99457
-* 1. num of class 2 bbox in total:  115586
-* 1. num of original chips that contain class 1:  6138
-* 1. num of original chips that cntain class 2 bboxes:  15209
-* 1. num of class 1 chips augmented:  25323
-* 1. num of class 2 chips augmented:  16306
-* 1. number of chips added by shift:  3496
-* 1. num of chips that contain class 1 bbox in total:  31461
-* 1. num of chips that contain class 2 bbox in total:  31515
-* 1. INFO:root:saved: 43649 train chips
+* INFO:root:Max chips per resolution: 25972 
+* INFO:root:Tot Box: 212175
+* INFO:root:Chips: 17315
+* for class: 1
+* augmentation applied:  26035
+* num of black small chips removed:  996
+* num of small chips containing clouds: 46
+* num of original class 1 bboxes:  26490
+* num of original class 2 bboxes:  66170
+* num of class 1 bbox augmented:  71134
+* num of class 2 bbox augmented:  48381
+* num of class 1 bbox in total:  97624
+* num of class 2 bbox in total:  114551
+* num of original chips that contain class 1:  5933
+* num of original chips that cntain class 2 bboxes:  15007
+* num of class 1 chips augmented:  25227
+* num of class 2 chips augmented:  16216
+* number of chips added by shift:  3283
+* num of chips that contain class 1 bbox in total:  31160
+* num of chips that contain class 2 bbox in total:  31223
+* INFO:root:saved: 43350 train chips
 
 
 - val data (harvey_val_tomnod_2class.record )
