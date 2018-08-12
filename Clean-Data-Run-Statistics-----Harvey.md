@@ -13,6 +13,7 @@ TODO: There are fewer chips used than in geojson. Need to clean geojson
 
 - Before manual cleaning
 
+
 * The total number of bboxes for training + test: 126937
 * The total number of bboxes for damaged buildings training + test: 12407
 * The total number of bboxes for non-damaged buildings training + test: 114530
@@ -34,7 +35,7 @@ TODO: There are fewer chips used than in geojson. Need to clean geojson
 
 # SSD 2class + augmentation
 
-- train data
+- train data (harvey_train_tomnod_2class_aug.record)
 
 * 1. INFO:root:Max chips per resolution: 26284 
 * 1. INFO:root:Tot Box: 215043
