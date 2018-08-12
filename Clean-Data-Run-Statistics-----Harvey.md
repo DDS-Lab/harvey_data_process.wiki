@@ -73,3 +73,18 @@ deprecated
 * num of original chips that contain class 1:  727
 * num of original chips that cntain class 2 bboxes:  3015
 * INFO:root:saved: 3313 test chips
+
+
+
+- test data (harvey_test_tomnod_2class.record)
+
+* INFO:root:Max chips per resolution: 4701 
+* INFO:root:Tot Box: 13611
+* INFO:root:Chips: 3134
+* num of black small chips removed:  0
+* num of small chips containing clouds: 9
+* num of original class 1 bboxes:  1819
+* num of original class 2 bboxes:  11792
+* num of original chips that contain class 1:  682
+* num of original chips that cntain class 2 bboxes:  2868
+* INFO:root:saved: 3134 test chips
