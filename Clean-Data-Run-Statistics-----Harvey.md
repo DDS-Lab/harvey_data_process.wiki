@@ -87,3 +87,6 @@ TODO: There are fewer chips used than in geojson. Need to clean geojson
 * num of original chips that contain class 1:  682
 * num of original chips that cntain class 2 bboxes:  2868
 * INFO:root:saved: 3134 test chips
+
+
+# SSD 2class + no augmentation
