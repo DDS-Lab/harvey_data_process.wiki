@@ -15,3 +15,8 @@
 * The total number of bboxes for damaged buildings training + test: 12407
 * The total number of bboxes for non-damaged buildings training + test: 114530
 * The total number of 2048 chips for training + test: 1014
+
+- Geojson cleaning
+   - automatic cloud removal: 3163
+   - manual removal:3601
+   - total (set) : 6764
