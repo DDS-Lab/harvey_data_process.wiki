@@ -61,7 +61,7 @@ deprecated
 * 1. INFO:root:saved: 43649 train chips
 
 
-- val data
+- val data (harvey_val_tomnod_2class.record )
 
 * INFO:root:Max chips per resolution: 4969 
 * INFO:root:Tot Box: 16134
