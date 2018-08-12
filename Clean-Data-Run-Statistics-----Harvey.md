@@ -90,3 +90,25 @@ TODO: There are fewer chips used than in geojson. Need to clean geojson
 
 
 # SSD 2class + no augmentation
+
+train data
+
+* INFO:root:Max chips per resolution: 21121 
+* INFO:root:Tot Box: 67632
+* INFO:root:Chips: 14081
+* num of black small chips removed:  985
+* num of small chips containing clouds: 45
+* num of original class 1 bboxes:  7714
+* num of original class 2 bboxes:  59918
+* num of class 1 bbox augmented:  0
+* num of class 2 bbox augmented:  0
+* num of class 1 bbox in total:  7714
+* num of class 2 bbox in total:  59918
+* num of original chips that contain class 1:  2699
+* num of original chips that cntain class 2 bboxes:  13023
+* num of class 1 chips augmented:  0
+* num of class 2 chips augmented:  0
+* number of chips added by shift:  0
+* num of chips that contain class 1 bbox in total:  2699
+* num of chips that contain class 2 bbox in total:  13023
+* INFO:root:saved: 14081 train chips
