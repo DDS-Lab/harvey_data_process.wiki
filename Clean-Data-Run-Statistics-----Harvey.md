@@ -18,5 +18,5 @@
 
 - Geojson cleaning
    - automatic cloud removal: 3163
-   - manual removal:3517
-   - total (set) : 6680
+   - manual removal:3508
+   - total (set) : 6671
