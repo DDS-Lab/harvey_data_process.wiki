@@ -1,4 +1,6 @@
 # Train/val/test 2048 chips #
+TODO: There are fewer chips used than in geojson. Need to clean geojson
+
 - train: 722 (580 train + 142 val)  
 - test: 153
 - folder name: /home/ubuntu/anyan/harvey_data/
