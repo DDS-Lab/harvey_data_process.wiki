@@ -93,9 +93,9 @@ on ssd_xView
 
 # SSD 2class + no augmentation
 
-on 54.244.179.66 (ssd_tomnod_2class_noaug)
+- on 54.244.179.66 (ssd_tomnod_2class_noaug)
 
-train data
+- train data
 
 * INFO:root:Max chips per resolution: 21121 
 * INFO:root:Tot Box: 67632
@@ -121,7 +121,8 @@ train data
 
 
 - 172.31.6.181 (ssd_tomnod_1class_aug)
-train:
+
+- train:
 
 * INFO:root:Max chips per resolution: 29620 
 * INFO:root:Tot Box: 106043
