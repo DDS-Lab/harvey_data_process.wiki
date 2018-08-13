@@ -193,3 +193,6 @@ test dat
 * num of chips that contain class 1 bbox in total:  3057
 * num of chips that contain class 2 bbox in total:  14940
 * INFO:root:saved: 16355 train chips
+
+
+# Faster RCNN inception V2 on Tomnod 2class + aug data
