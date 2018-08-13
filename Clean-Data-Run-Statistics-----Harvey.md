@@ -203,3 +203,5 @@ test dat
 
 
 # Faster RCNN inception V2 on Tomnod 2class + aug data
+
+- ssd_tomnod_frcnn
