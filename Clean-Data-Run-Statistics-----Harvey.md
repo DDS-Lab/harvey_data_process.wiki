@@ -146,16 +146,16 @@ train:
 
 - val data
 
-* INFO:root:Max chips per resolution: 4969 
-* INFO:root:Tot Box: 16134
-* INFO:root:Chips: 3313
+* INFO:root:Max chips per resolution: 5778 
+* INFO:root:Tot Box: 2496
+* INFO:root:Chips: 3852
 * num of black small chips removed:  298
 * num of small chips containing clouds: 11
-* num of original class 1 bboxes:  2368
-* num of original class 2 bboxes:  13766
-* num of original chips that contain class 1:  727
-* num of original chips that cntain class 2 bboxes:  3015
-* INFO:root:saved: 3313 test chips
+* num of original class 1 bboxes:  2496
+* num of original class 2 bboxes:  14331
+* num of original chips that contain class 1:  832
+* num of original chips that cntain class 2 bboxes:  3442
+* INFO:root:saved: 3852 test chips
 
 
 
