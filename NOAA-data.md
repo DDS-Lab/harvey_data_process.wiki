@@ -5,7 +5,7 @@
 
 # 2class chipped data #
 
-on ssd_noaa_2class
+on ssd_noaa_2class(34.221.85.64)
 
 - train data:
 
