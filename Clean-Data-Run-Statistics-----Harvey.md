@@ -119,6 +119,8 @@ train data
 
 # Tomnod 1 class + Augmentation 
 
+
+- 172.31.6.181 (ssd_tomnod_1class_aug)
 train:
 
 * INFO:root:Max chips per resolution: 29620 
