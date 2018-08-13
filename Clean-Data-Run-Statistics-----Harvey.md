@@ -35,6 +35,8 @@ TODO: There are fewer chips used than in geojson. Need to clean geojson
 
 # SSD 2class + augmentation
 
+on ssd_xView
+
 - train data (harvey_train_tomnod_2class_aug.record)
 
 * INFO:root:Max chips per resolution: 25972 
@@ -90,6 +92,8 @@ TODO: There are fewer chips used than in geojson. Need to clean geojson
 
 
 # SSD 2class + no augmentation
+
+on 54.244.179.66 (ssd_tomnod_2class_noaug)
 
 train data
 
