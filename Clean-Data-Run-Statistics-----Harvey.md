@@ -177,6 +177,10 @@ test dat
 
 # Tomnod 1 class no augmentation
 
+- 34.218.75.232 (ssd_tomnod_1class_noaug)
+
+- training data
+
 * INFO:root:Max chips per resolution: 24532 
 * INFO:root:Tot Box: 8159
 * INFO:root:Chips: 16355
