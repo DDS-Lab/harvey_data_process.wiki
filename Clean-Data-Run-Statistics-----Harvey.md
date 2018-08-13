@@ -46,8 +46,8 @@ on ssd_xView
 * augmentation applied:  26035
 * num of black small chips removed:  996
 * num of small chips containing clouds: 46
-* num of original class 1 bboxes:  26490
-* num of original class 2 bboxes:  66170
+* num of original class 1 bboxes:  26490  (original + shifted chips)
+* num of original class 2 bboxes:  66170   (original + shifted chips)
 * num of class 1 bbox augmented:  71134
 * num of class 2 bbox augmented:  48381
 * num of class 1 bbox in total:  97624
