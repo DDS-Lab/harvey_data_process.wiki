@@ -116,3 +116,29 @@ train data
 * num of chips that contain class 1 bbox in total:  2699
 * num of chips that contain class 2 bbox in total:  13023
 * INFO:root:saved: 14081 train chips
+
+# Tomnod 1 class + Augmentation 
+
+train:
+
+* INFO:root:Max chips per resolution: 8736 
+* INFO:root:Tot Box: 93853  (ONLY class 1 chips)
+* INFO:root:Chips: 5824
+* for class: 1
+* augmentation applied:  21161
+* num of black small chips removed:  994
+* num of small chips containing clouds: 47
+* num of original class 1 bboxes:  27948
+* num of original class 2 bboxes:  10738
+* num of class 1 bbox augmented:  65905
+* num of class 2 bbox augmented:  0
+* num of class 1 bbox in total:  93853
+* num of class 2 bbox in total:  10738
+* num of original chips that contain class 1:  5824
+* num of original chips that cntain class 2 bboxes:  3455
+* num of class 1 chips augmented:  21161
+* num of class 2 chips augmented:  0
+* number of chips added by shift:  3518
+* num of chips that contain class 1 bbox in total:  26985
+* num of chips that contain class 2 bbox in total:  3455
+* INFO:root:saved: 26985 train chips
