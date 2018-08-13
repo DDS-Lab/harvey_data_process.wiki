@@ -175,3 +175,22 @@ test dat
 
 # Tomnod 1 class no augmentation
 
+* INFO:root:Max chips per resolution: 24532 
+* INFO:root:Tot Box: 8159
+* INFO:root:Chips: 16355
+* num of black small chips removed:  985
+* num of small chips containing clouds: 45
+* num of original class 1 bboxes:  8159
+* num of original class 2 bboxes:  62460
+* num of class 1 bbox augmented:  0
+* num of class 2 bbox augmented:  0
+* num of class 1 bbox in total:  8159
+* num of class 2 bbox in total:  62460
+* num of original chips that contain class 1:  3057
+* num of original chips that cntain class 2 bboxes:  14940
+* num of class 1 chips augmented:  0
+* num of class 2 chips augmented:  0
+* number of chips added by shift:  0
+* num of chips that contain class 1 bbox in total:  3057
+* num of chips that contain class 2 bbox in total:  14940
+* INFO:root:saved: 16355 train chips
