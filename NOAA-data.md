@@ -5,6 +5,8 @@
 
 # 2class chipped data #
 
+on ssd_noaa_2class
+
 - train data:
 
 * INFO:root:Max chips per resolution: 63702
