@@ -83,3 +83,15 @@ Major Damage and Destroyed = 2
 * INFO:root:saved: 11254 test chips
 
 
+- test data
+
+* INFO:root:Max chips per resolution: 19686 
+* INFO:root:Tot Box: 75670
+* INFO:root:Chips: 13124
+* num of black small chips removed:  10602
+* num of small chips containing clouds: 2
+* num of original class 1 bboxes:  71996
+* num of original class 2 bboxes:  3674
+* num of original chips that contain class 1:  12482
+* num of original chips that cntain class 2 bboxes:  1106
+* INFO:root:saved: 13124 test chips
