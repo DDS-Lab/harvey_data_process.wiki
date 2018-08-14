@@ -58,3 +58,28 @@ on ssd_noaa_2class(34.221.85.64)
 * num of original chips that contain class 1:  9358
 * num of original chips that cntain class 2 bboxes:  5611
 * INFO:root:saved: 13124 test chips
+
+
+# combined 2-class data
+
+Not Damaged, Affected and Minor Damaged = 1
+Major Damage and Destroyed = 2
+
+- train data
+
+
+
+- val data
+
+* INFO:root:Max chips per resolution: 16881 
+* INFO:root:Tot Box: 62273
+* INFO:root:Chips: 11254
+* num of black small chips removed:  8511
+* num of small chips containing clouds: 2
+* num of original class 1 bboxes:  58933
+* num of original class 2 bboxes:  3340
+* num of original chips that contain class 1:  10694
+* num of original chips that cntain class 2 bboxes:  941
+* INFO:root:saved: 11254 test chips
+
+
