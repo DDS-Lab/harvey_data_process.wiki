@@ -67,6 +67,27 @@ Major Damage and Destroyed = 2
 
 - train data
 
+* INFO:root:Max chips per resolution: 63702 
+* INFO:root:Tot Box: 357922
+* INFO:root:Chips: 42468
+* for class: 2
+* augmentation applied:  33631
+* num of black small chips removed:  34666
+* num of small chips containing clouds: 9
+* num of original class 1 bboxes:  217603
+* num of original class 2 bboxes:  10153
+* num of class 1 bbox augmented:  35725
+* num of class 2 bbox augmented:  94441
+* num of class 1 bbox in total:  253328
+* num of class 2 bbox in total:  104594
+* num of original chips that contain class 1:  40206
+* num of original chips that cntain class 2 bboxes:  3488
+* num of class 1 chips augmented:  12056
+* num of class 2 chips augmented:  32865
+* num of chips that contain class 1 bbox in total:  52262
+* num of chips that contain class 2 bbox in total:  36353
+* INFO:root:saved: 76099 train chips
+
 
 
 - val data
