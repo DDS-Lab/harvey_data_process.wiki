@@ -18,19 +18,7 @@ b. process_wv_ms_train.py - to format in a way that tensorflow requires + data a
 
 6. aug_util.py (list the diff augs)
 
-7. run_train.sh
 
-8. a. run_eval.sh
-
-b. export_model.sh
-
-9. a. infer_detections.sh
-
-b. cal_measure.sh (outputs csv file)
-
-10. a. check_model.py - place ground truth side by side with predictions
-
-b. create_detections.py
 
 # Data preparation
 
