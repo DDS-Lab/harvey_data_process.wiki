@@ -1,24 +1,3 @@
-## Process Flow
-
-1. convert geotiff_to_tiff.py
-
-2. a. plo_bbox.py
-
-b. identify_bad_labels.py
-
-3. a. train_test_split.py
-
-b. split_geojson.py
-
-4. get_data_stat.py
-
-5. a. wv_util.py
-
-b. process_wv_ms_train.py - to format in a way that tensorflow requires + data augmentation
-
-6. aug_util.py (list the diff augs)
-
-
 
 # Data preparation
 
