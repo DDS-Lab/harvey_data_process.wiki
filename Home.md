@@ -37,9 +37,12 @@ Training on 2-class produces a far better model than using only damaged building
 
 
 ![flooded_large](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded_large.png)
-Predicted damaged/flooded buildings (red) and non-damaged buildings (green)
+<center>Predicted damaged/flooded buildings (red) and non-damaged buildings (green)</center>
+
+
 
 ![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/blue-tarp.jpg)
+
 ![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/roof-damage.jpg)
 ![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded2.jpg)
 ![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded3.jpg)
