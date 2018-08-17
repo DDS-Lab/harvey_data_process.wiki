@@ -26,7 +26,7 @@ Then the chips and its associated labels went though optional processing (i.e., 
 
 Inception v2 was chosen as the backbone network for SSD. A single GPU (Tesla K80) machine on AWS was used for model training. Three experiments were conducted using three different training datasets described above. The results are shown in Table 1. 
 
-|                                      | damaged building | non-damaged building | mAP         |
+|                                      | damaged/flooded building | non-damaged building | mAP         |
 |--------------------------------------|------------------|----------------------|-------------|
 | damaged only                         | 0.0523           | NA                   | 0.0523      |
 | damaged + non-damaged                | 0.3352           | 0.5703               | 0.4528      |
@@ -36,8 +36,13 @@ Inception v2 was chosen as the backbone network for SSD. A single GPU (Tesla K80
 Training on 2-class produces a far better model than using only damaged building bounding boxes. This may because adding non-damaged buildings data increases model's overall capability to identify buildings, either damaged or non-damaged. Data augmentation helped boosting performance for both damaged and non-damaged buildings. Visualizations of inference results from "Augmented damaged + non-damaged" model are shown in the figures below.
 
 
-![flooded_large](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded_large.png=1000x1000)
+![flooded_large](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded_large.png)
+Predicted damaged/flooded buildings (red) and non-damaged buildings (green)
 
+![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/blue-tarp.jpg)
+![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/roof-damage.jpg)
+![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded2.jpg)
+![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded3.jpg)
 
 
 # Reference:
