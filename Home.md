@@ -12,7 +12,11 @@ Two object detection algorithms, [Single Shot Multibox Detector](https://arxiv.o
 We used[tensorflow object detection API](https://github.com/tensorflow/models) to run SSD and Faster R-CNN. We used a baseline model provided by [xView Challenge](https://github.com/DIUx-xView/) as pre-trained model for SSD. This repository contains code performs data processing training, specifically, 1) image chipping, 2) bounding box visualization, 3) train-test split, 4) data augmentation, 5) convert imagery and labels into TFrecord, 6) inference, 7) scoring, 8) cloud removal, 9) black region removal, etc. See [here](https://github.com/DDS-Lab/harvey_data_process/wiki/Workflow). We fed the data into SSD and Faster R-CNN and predicted the bounding boxes for damaged and non-damaged buildings. 
 
 
+# Data Processing 
 
+The dataset contains 875 satellite imagery of the size 2048 x 2048 in geotiff format. Each of the imagery contains at least one building. The dataset also includes a geojson file containing bounding box location and its class (damaged building or non-damaged building). The dataset contains many invalid bounding boxes that do not cover any building, for example, bounding boxes over the cloud or in the field. Automatic cloud removal method was applied and followed by manual cleaning. Data was then split into training, validation, and test set. 
+
+Imagery were converted to tiff files and chipped into smaller non-overlapping images for  Different sizes (500 x 500, 300 x 300, and 200 x 200) were experimented 
 
 
 
