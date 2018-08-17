@@ -24,7 +24,11 @@ Then the chips and its associated labels went though optional processing (i.e., 
 
 # Experiments
 
+### SSD 
+
 Inception v2 was chosen as the backbone network for SSD. A single GPU (Tesla K80) machine on AWS was used for model training. Three experiments were conducted using three different training datasets described above. The results are shown in Table 1. 
+
+                            Table 1, Average Precision (AP) Scores for Each Model Run
 
 |                                      | damaged/flooded building | non-damaged building | mAP         |
 |--------------------------------------|------------------|----------------------|-------------|
@@ -33,11 +37,12 @@ Inception v2 was chosen as the backbone network for SSD. A single GPU (Tesla K80
 | damaged + non-damaged + augmentation | 0.4742           | 0.6223               | 0.5483 |
 
 
+
 Training on 2-class produces a far better model than using only damaged building bounding boxes. This may because adding non-damaged buildings data increases model's overall capability to identify buildings, either damaged or non-damaged. Data augmentation helped boosting performance for both damaged and non-damaged buildings. Visualizations of inference results from "Augmented damaged + non-damaged" model are shown in the figures below.
 
 
 ![flooded_large](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded_large.png)
-<center>Predicted damaged/flooded buildings (red) and non-damaged buildings (green)</center>
+        <center>Predicted damaged/flooded buildings (red) and non-damaged buildings (green)</center>
 
 
 ![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/blue-tarp.jpg)
@@ -46,6 +51,12 @@ Training on 2-class produces a far better model than using only damaged building
 ![](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded3.jpg)
 
 <center>Comparison between ground truth (left panel, '1' denotes damaged/flooded buildings, '2' denotes non-damaged buildings) and predictions (right panel, green denotes damaged buildings and teal denotes non-damaged buildings). The model is able to pick different damaged types including flooded building, blue tarp on the roof, and crashed buildings. </center>
+
+
+### Faster R-CNN
+Faster R-CNN with inception v2 backbone network was applied to the "Augmented damaged + non-damaged" training dataset. Average Precision is 0.31 for damaged/flooded buildings, 0.61 for non-damaged buildings, and 0.46 on average for the two classes. SSD outperformed Faster-RCNN in this case maybe due to the availability of pre-trained model using xView data. 
+
+
 
 # Reference:
 
