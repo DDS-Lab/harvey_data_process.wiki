@@ -36,6 +36,8 @@ Inception v2 was chosen as the backbone network for SSD. A single GPU (Tesla K80
 Training on 2-class produces a far better model than using only damaged building bounding boxes. This may because adding non-damaged buildings data increases model's overall capability to identify buildings, either damaged or non-damaged. Data augmentation helped boosting performance for both damaged and non-damaged buildings. Visualizations of inference results from "Augmented damaged + non-damaged" model are shown in the figures below.
 
 
+![flooded_large](https://github.com/DDS-Lab/harvey_data_process/blob/master/tomnod_vis/flooded_large.png=1000x1000)
+
 
 
 # Reference:
