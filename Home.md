@@ -25,8 +25,13 @@ Then the chips and its associated labels went though optional processing (i.e., 
 
 # Experiments
 
-Inception v2 was chosen as the backbone network for SSD. A single GPU (Tesla K80) machine on AWS was used for model training. 
+Inception v2 was chosen as the backbone network for SSD. A single GPU (Tesla K80) machine on AWS was used for model training. Three experiments were conducted using three different training datasets described above. The results are shown in Table 1. 
 
+|                                      | damaged building | non-damaged building | mAP         |
+|--------------------------------------|------------------|----------------------|-------------|
+| damaged only                         | 0.0523           | NA                   | 0.0523      |
+| damaged + non-damaged                | 0.3352           | 0.5703               | 0.4528      |
+| damaged + non-damaged + augmentation | 0.4742           | 0.6223               | 0.5483 |
 
 
 
